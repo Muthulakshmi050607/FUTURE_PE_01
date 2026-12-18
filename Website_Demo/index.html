@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BakeCraft Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">🍰 BakeCraft Bakery</h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Products</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span>WELCOME TO BAKECRAFT</span>
+            <h1>Custom Cakes, Fresh Bakes and Happy Moments!</h1>
+            <p>Explore custom cakes, fresh pastries, cookies and artisan breads for every occasion.</p>
+            <a href="#services" class="btn">Explore Our Menu</a>
+            <a href="#contact" class="btn secondary">Request a Custom Cake</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Your Ideas, Your Occasions, Our Bakes</h2>
+        <p>Welcome to BakeCraft Bakery, where creativity meets flavour. We offer personalized cakes and baked treats for birthdays, weddings, anniversaries and everyday enjoyment.</p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Discover Your Favourite Bakes</h2>
+
+        <div class="product-grid">
+
+            <article class="product-card">
+                <div class="product-icon">🎂</div>
+                <h3>Customized Birthday Cakes</h3>
+                <p>Celebrate your birthday with a personalized cake inspired by your favourite colours, themes and design preferences.</p>
+                <a href="#contact" class="btn">Request Your Birthday Cake</a>
+            </article>
+
+            <article class="product-card">
+                <div class="product-icon">💍</div>
+                <h3>Wedding & Anniversary Cakes</h3>
+                <p>Celebrate important milestones with cake designs that reflect your wedding or anniversary theme.</p>
+                <a href="#contact" class="btn">Discuss Your Celebration Cake</a>
+            </article>
+
+            <article class="product-card">
+                <div class="product-icon">🧁</div>
+                <h3>Fresh Pastries & Cupcakes</h3>
+                <p>Discover pastries and cupcakes for afternoon breaks, gatherings and thoughtful gifts.</p>
+                <a href="#contact" class="btn">Explore Pastries and Cupcakes</a>
+            </article>
+
+            <article class="product-card">
+                <div class="product-icon">🍪</div>
+                <h3>Cookies & Artisan Breads</h3>
+                <p>Enjoy cookies for snack breaks and artisan breads that complement your favourite meals.</p>
+                <a href="#contact" class="btn">Discover Cookies and Breads</a>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="benefits">
+        <h2>Why Choose BakeCraft?</h2>
+        <div class="benefit-grid">
+            <p>🎨 Personalized Cake Designs</p>
+            <p>🥐 Sweet and Savoury Products</p>
+            <p>🎉 Bakes for Every Occasion</p>
+            <p>🎁 Thoughtful Gifting Options</p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Bring Your Cake Ideas to Life!</h2>
+        <p>Tell us about your preferred cake design and celebration.</p>
+
+        <form id="enquiryForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+
+            <select required>
+                <option value="">Select a Product</option>
+                <option>Birthday Cake</option>
+                <option>Wedding Cake</option>
+                <option>Pastries and Cupcakes</option>
+                <option>Cookies and Breads</option>
+            </select>
+
+            <textarea placeholder="Tell us your requirements" required></textarea>
+
+            <button type="submit" class="btn">Start Your Cake Enquiry</button>
+        </form>
+
+        <p id="formMessage"></p>
+        <small>Demonstration form only. No actual orders are processed.</small>
+    </section>
+
+    <footer>
+        <h3>BakeCraft Bakery</h3>
+        <p>Crafting Happiness, One Bite at a Time.</p>
+        <p>AI-Generated Website Copy | Future Interns – Task 01</p>
+        <p>Fictional Business Demonstration</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff8f0;
+    color: #4b2e24;
+    line-height: 1.7;
+}
+
+header {
+    background: #fffaf5;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #8b4513;
+    font-family: Georgia, serif;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4b2e24;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #c47b43;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(90deg, rgba(35,18,10,.85),
+        rgba(35,18,10,.25)),
+        url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 720px;
+    animation: fadeIn 1s ease;
+}
+
+.hero span {
+    letter-spacing: 5px;
+    color: #ffd5a5;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a65d32;
+    color: white;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 6px 3px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #753b20;
+    transform: translateY(-3px);
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 2px solid white;
+}
+
+.btn.secondary:hover {
+    background: #ffffff25;
+}
+
+section {
+    padding: 75px 8%;
+    scroll-margin-top: 100px;
+}
+
+section h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 38px);
+    text-align: center;
+    margin-bottom: 25px;
+    color: #713d28;
+}
+
+.about {
+    text-align: center;
+    background: #fffaf5;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+}
+
+.services {
+    background: #f8e8d8;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 22px;
+    padding: 30px 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px #57311b12;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px #57311b25;
+}
+
+.product-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    color: #8b4513;
+    margin-bottom: 15px;
+}
+
+.product-card p {
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.benefits {
+    background: #fffaf5;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.benefit-grid p {
+    background: #f8e8d8;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.contact {
+    background: #efd5bf;
+    text-align: center;
+}
+
+form {
+    max-width: 550px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #d7b69b;
+    border-radius: 10px;
+    background: white;
+    font: inherit;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #a65d32;
+}
+
+#formMessage {
+    font-weight: bold;
+    color: #386641;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #4b2e24;
+    color: #fff3e5;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+footer p {
+    margin-top: 8px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
