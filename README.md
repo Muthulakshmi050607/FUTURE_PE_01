@@ -1,87 +1,34 @@
 # BakeCraft AI – AI Website Copy Generator for Local Businesses
 
-## Project Overview
+**Muthu Lakshmi · Future Interns · Prompt Engineering · Task 1**
 
-This project was developed as part of Future Interns – Prompt Engineering Internship, Task 01.
+[Project report](BakeCraft_AI_Report.pdf) | [Reusable prompts](Prompts.md) | [Selected outputs](Outputs.md)
 
-BakeCraft Bakery is a fictional local business used to demonstrate how structured AI prompts can generate professional, customer-focused website content.
+## Cake Square · Anna Nagar West, Chennai
 
-## Project Objectives
+A family choosing a birthday cake might start with a favourite theme. A wedding planner may already have a date and need to discuss a design. I used ChatGPT to write homepage copy, service descriptions and calls to action for both situations.
 
-- Generate engaging homepage content.
-- Create persuasive service descriptions.
-- Develop effective Call-to-Action (CTA) content.
-- Evaluate and refine AI-generated content.
-- Demonstrate the refined content through a website.
+| Customer need | Example button | Preview |
+| --- | --- | --- |
+| Discover the range | Explore Our Cakes | [Homepage](Previews/homepage.png) |
+| Discuss a design | Enquire About Wedding Cakes | [Services](Previews/services.png) |
+| Check ordering details | Read Our FAQs | [Seven calls to action](Previews/cta.png) |
+| Compare writing styles | Find Your Dream Cake | [Tone variations](Previews/tones.png) |
 
-## Tools and Technologies
+## How to reuse the prompts
 
-- ChatGPT
-- Prompt Engineering
-- HTML5
-- CSS3
-- JavaScript
-- Visual Studio Code
-- Markdown
+1. Open [the templates](Prompts.md) and replace the business, location, services, audience, tone and sources.
+2. Paste the shared brief and one task into ChatGPT. Keeping the brief fixed makes it easier to compare tone variations.
+3. Check factual claims against the sources and make sure each button describes the intended next step.
 
-## Project Workflow
+## Prototype and evidence
 
-1. Business profile creation
-2. Structured prompt development
-3. AI content generation
-4. Content quality evaluation
-5. Prompt and content refinement
-6. Website demonstration
-7. Enquiry form testing
+**BakeCraft Bakery** is the fictional prototype built with HTML, CSS and JavaScript. The website demo illustrates how the copy fits into a page. **Cake Square** is the real business used for the independent writing case study.
 
-## Prompt Engineering Techniques
+The original project folders hold the business profile, prompts, generated drafts, screenshots and website demo. The four previews above are formatted selections. The service summaries have been edited for readability.
 
-- Role-based prompting
-- Context-based prompting
-- Structured output instructions
-- Constraint-based prompting
-- Iterative refinement
-- Content validation
+## Sources and scope
 
-## Project Structure
+[Cake Square FAQ](https://cakesquare.com/faq/) · [Store directory](https://cakesquare.com/contact-us/)
 
-- **Business_Profile.md:** Fictional business information.
-- **Prompts:** Structured AI prompts.
-- **Generated_Outputs:** Original and refined AI-generated content.
-- **Screenshots:** Evidence of content generation and website testing.
-- **Website_Demo:** HTML, CSS and JavaScript files.
-
-## Key Outcomes
-
-- Professional homepage content.
-- Customer-focused service descriptions.
-- Clear and persuasive CTA variations.
-- Original versus refined content comparison.
-- Interactive bakery website demonstration.
-- Successful demonstration of enquiry form confirmation.
-
-## How to Run
-
-1. Open the Website_Demo folder.
-2. Open index.html in a web browser.
-3. Explore the website and test the demonstration enquiry form.
-
-## Ethical Considerations
-
-The project avoids fabricated customer reviews, prices, discounts and unsupported performance claims. BakeCraft Bakery is fictional, and the enquiry form does not process actual orders.
-
-## Conclusion
-
-This project demonstrates how structured prompt engineering and iterative refinement can transform AI-generated text into practical website content for local businesses.
-
-Actual conversion performance would require real-world testing.
-
----
-
-**Internship:** Future Interns
-
-**Domain:** Prompt Engineering
-
-**Task:** 01
-
-**Project:** BakeCraft AI
+This educational project is independent of Cake Square. Button labels are proposed copy. No sales or conversion results are claimed.
